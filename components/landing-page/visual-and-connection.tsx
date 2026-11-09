@@ -173,7 +173,7 @@ export default function VisualAndConnection() {
           transition={{ duration: 0.9, ease: "easeOut" }}
         >
           <div
-            className="relative aspect-[3/5] w-full bg-emerald-950 md:aspect-[16/8] lg:aspect-[16/7]"
+            className="relative aspect-[3/2] w-full bg-emerald-950 md:aspect-[16/8] lg:h-135 w-12"
             onMouseEnter={revealControls}
             onMouseMove={revealControls}
             onMouseLeave={hideControls}
@@ -183,7 +183,7 @@ export default function VisualAndConnection() {
             <video
               ref={videoRef}
               className="absolute inset-0 h-full w-full object-cover"
-              src="/videos/gallery/highlight/highlight-01.mp4"
+              src="/videos/gallery/ask-gabi-intro.mp4"
               playsInline
               preload="metadata"
               onPlay={() => setIsPlaying(true)}
@@ -193,27 +193,6 @@ export default function VisualAndConnection() {
 
             {/* Video Overlay */}
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-emerald-950/70 via-transparent to-emerald-950/10" />
-
-            {/* Video Caption */}
-            <motion.div
-              className="pointer-events-none absolute bottom-4 left-5 right-5 sm:bottom-2 sm:left-5 sm:right-10"
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
-              transition={{ duration: 0.15, delay: 0.15 }}
-            >
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600 sm:text-base">
-                Gabriel Obekpa
-              </p>
-
-              <h3 className="text-2xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-                My Journey. My Message.
-              </h3>
-
-              <p className="text-sm font-semibold leading-6 text-white/80 sm:text-base">
-                Real experiences. Valuable lessons. A message for the next generation.
-              </p>
-            </motion.div>
 
             {/* Central Play / Pause Button */}
             <button
