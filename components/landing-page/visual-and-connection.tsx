@@ -179,11 +179,11 @@ export default function VisualAndConnection() {
             onMouseLeave={hideControls}
             onTouchStart={revealControls}
           >
-
             <video
               ref={videoRef}
               className="absolute inset-0 h-full w-full object-cover"
               src="/videos/gallery/ask-gabi-intro.mp4"
+              poster="/images/videothumb.webp"
               playsInline
               preload="metadata"
               onPlay={() => setIsPlaying(true)}

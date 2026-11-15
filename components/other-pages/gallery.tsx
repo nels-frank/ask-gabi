@@ -67,6 +67,17 @@ const highlights: VideoItem[] = Array.from({ length: 5 }, (_, index) => ({
 }));
 
 const videos = [...shortClips, ...highlights];
+const fadeUp = {
+  hidden: { opacity: 0, y: 35 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.7,
+      ease: "easeOut" as const,
+    },
+  },
+};
 
 const categories: { label: Category; count: number }[] = [
   { label: "All Media", count: photos.length + videos.length },
@@ -249,10 +260,10 @@ export default function GalleryPage() {
                 <motion.button
                   key={photo.id}
                   type="button"
-                  initial={{ opacity: 0, y: 12 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.35, delay: (index % 4) * 0.04 }}
+                  variants={fadeUp}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: false, amount: 0.30 }}
                   onClick={() => setSelectedPhoto(photo)}
                   aria-label={`View ${photo.alt}`}
                   className="group relative block aspect-[3/4] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-200 text-left shadow-sm"
@@ -294,10 +305,10 @@ export default function GalleryPage() {
               {filteredVideos.map((video, index) => (
                 <motion.article
                   key={video.id}
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: (index % 3) * 0.05 }}
+                  variants={fadeUp}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: false, amount: 0.30 }}
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
                 >
                   <div className="relative aspect-video bg-green-950">
