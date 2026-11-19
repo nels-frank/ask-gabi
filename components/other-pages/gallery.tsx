@@ -352,7 +352,6 @@ export default function GalleryPage() {
       </section>
 
       {/* CLOSING CTA */}
-      {/* CLOSING CTA */}
       <section className="px-3 py-2 md:px-8 md:py-12">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-0xl bg-green-950 px-3 py-4 text-white sm:px-10 md:py-14">
           <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-green-600/40 blur-3xl" />
