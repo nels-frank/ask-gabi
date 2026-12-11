@@ -53,7 +53,7 @@ export default function AboutUs() {
 
               <div className="relative h-full w-full overflow-hidden rounded-3xl border-4 border-white bg-green-100 shadow-xl">
                 <Image
-                  src="/images/about-us.jpg"
+                  src="/images/about-us.webp"
                   alt="Gabriel Obekpa"
                   fill
                   className="object-cover object-bottom"

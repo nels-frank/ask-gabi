@@ -260,7 +260,7 @@ export default function WhatIWantToShare() {
                 href="/contact"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-lime-400 px-6 py-3 text-sm font-bold text-emerald-950 transition hover:bg-lime-300"
               >
-                Connect With ASK GABI
+                Connect With GABI
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

@@ -173,7 +173,7 @@ export default function VisualAndConnection() {
           transition={{ duration: 0.9, ease: "easeOut" }}
         >
           <div
-            className="relative aspect-[3/2] w-full bg-emerald-950 md:aspect-[16/8] lg:h-135 w-12"
+            className="relative aspect-[3/2] w-full bg-emerald-950 md:aspect-[16/8] lg:mx-auto lg:aspect-video lg:max-w-[calc((110svh-12rem)*16/9)]"
             onMouseEnter={revealControls}
             onMouseMove={revealControls}
             onMouseLeave={hideControls}
@@ -254,7 +254,7 @@ export default function VisualAndConnection() {
         >
           <motion.a
             variants={fadeUp}
-            href="#"
+            href="https://www.instagram.com/askgabi.football?bqrl=aDFzcTR4OWFjMGVi&utm_source=qr"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -263,7 +263,7 @@ export default function VisualAndConnection() {
             <FaInstagram className="h-8 w-8 sm:h-9 sm:w-9 md:h-11 md:w-11" />
           </motion.a>
 
-          <motion.a
+          {/* <motion.a
             variants={fadeUp}
             href="#"
             target="_blank"
@@ -305,7 +305,7 @@ export default function VisualAndConnection() {
             className="flex h-14 w-14 items-center justify-center rounded-2xl bg-black text-white shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl sm:h-16 sm:w-16 md:h-20 md:w-20"
           >
             <FaTiktok className="h-8 w-8 sm:h-9 sm:w-9 md:h-11 md:w-11" />
-          </motion.a>
+          </motion.a> */}
         </motion.div>
 
       </div>

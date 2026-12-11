@@ -12,7 +12,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
-const WHATSAPP_NUMBER = "234XXXXXXXXXX"; // Replace with Gabriel's WhatsApp number, digits only.
+const WHATSAPP_NUMBER = "381645532242"; // Replace with Gabriel's WhatsApp number, digits only.
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -36,7 +36,7 @@ export default function ContactPage() {
     }
 
     const message = [
-      "Hello Gabriel, I am reaching out through ASK GABI.",
+      "Hello Gabi, I am reaching out through ASK GABI.",
       "",
       `Name: ${formData.name}`,
       `Email: ${formData.email || "Not provided"}`,

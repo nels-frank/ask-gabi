@@ -64,7 +64,7 @@ export default function PlayerBehindAskGabi() {
 
           <div className="mt-8">
             <Link
-              href="/about"
+              href="/journey"
               className="group inline-flex items-center gap-3 rounded-xl bg-emerald-950 px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-emerald-950/20 transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-800 hover:shadow-xl"
             >
               Discover My Journey

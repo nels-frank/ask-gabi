@@ -58,7 +58,7 @@ export default function SiteHeader() {
 
         {/* Desktop Connect Button */}
         <Link
-          href="#contact"
+          href="contact"
           className="hidden items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 text-[15px] font-extrabold text-white transition-all duration-200 hover:border-emerald-300 hover:bg-emerald-400 hover:text-[#003d2b] lg:flex"
         >
           <UserRound size={18} strokeWidth={2.5} />
@@ -101,7 +101,7 @@ export default function SiteHeader() {
             ))}
 
             <Link
-              href="#contact"
+              href="/contact"
               onClick={() => setMobileOpen(false)}
               className="mt-5 flex items-center justify-center gap-2 rounded-full bg-emerald-400 px-5 py-3 text-[16px] font-extrabold text-[#003d2b] transition hover:bg-emerald-300"
             >

@@ -17,43 +17,44 @@ import {
 
 const quickLinks = [
   { label: "Home", href: "/" },
-  { label: "My Story", href: "/my-story" },
-  { label: "Football Journey", href: "/football-journey" },
-  { label: "Why ASK GABI", href: "/why-ask-gabi" },
-  { label: "Our Vision & Mission", href: "/vision-mission" },
+  { label: "My Story", href: "/about" },
+  { label: "Football Journey", href: "/journey" },
+  { label: "Mentorship", href: "/mentorship" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const supportLinks = [
-  { label: "What We Share", href: "/what-i-want-to-share" },
-  { label: "Professional Network", href: "/professional-network" },
-  { label: "Media & Moments", href: "/media" },
+  { label: "What We Share", href: "/mentorship" },
+  { label: "Professional Network", href: "/journey" },
+  { label: "Media & Moments", href: "/gallery" },
   { label: "Contact ASK GABI", href: "/contact" },
 ];
 
 const socialLinks = [
   {
     label: "Instagram",
-    href: "https://www.instagram.com/",
+    href: "https://www.instagram.com/askgabi.football?bqrl=aDFzcTR4OWFjMGVi&utm_source=qr",
     icon: FaInstagram,
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/",
+    // href: "https://www.facebook.com/",
     icon: FaFacebookF,
   },
   {
     label: "YouTube",
-    href: "https://www.youtube.com/",
+    // href: "https://www.youtube.com/",
     icon: FaYoutube,
   },
   {
     label: "X",
-    href: "https://x.com/",
+    // href: "https://x.com/",
     icon: FaXTwitter,
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/",
+    // href: "https://www.tiktok.com/",
     icon: FaTiktok,
   },
 ];
@@ -66,15 +67,9 @@ export default function SiteFooter() {
         <div className="grid gap-6 grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 lg:gap-6">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link href="/" className="inline-flex flex-col">
-              <span className="text-3xl font-black tracking-tight">
-                ASK <span className="text-lime-400">GABI</span>
-              </span>
-              <span className="mt-1 text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-200/70">
-                Real Experience. Real Guidance.
-              </span>
-            </Link>
-
+            <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-lime-400">
+              Real Experience, Real Guidance.
+            </h2>
             <p className="mt-2 max-w-sm text-sm text-left font-bold leading-7 text-emerald-100/75">
               Helping African footballers, especially Nigerian players,
               make informed career decisions through real experience,
@@ -88,7 +83,7 @@ export default function SiteFooter() {
               Explore
             </h2>
 
-            <ul className="mt-1 space-y-4">
+            <ul className="mt-1">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
@@ -175,10 +170,10 @@ export default function SiteFooter() {
 
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-emerald-100/60 sm:text-sm">
             <Link
-              href="/privacy-policy"
+              href="https:frankadzua.vercel.app"
               className="transition hover:text-lime-400"
             >
-              Website Designed by Nels-Script Tech:
+              Website Designed by Nelsians Technologies:
             </Link>
 
             <Link

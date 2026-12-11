@@ -31,12 +31,12 @@ export default function FloatingAskGabi() {
   }, []);
 
   const message = encodeURIComponent(
-    "Hello ASK GABI, I would like to make an enquiry."
+    "Hi GABI, I would like to make an enquiry about ..."
   );
 
   return (
     <a
-      href={`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`}
+      href={`https://wa.me/${381645532242}?text=${message}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Ask Gabi on WhatsApp"
@@ -57,3 +57,8 @@ export default function FloatingAskGabi() {
     </a>
   );
 }
+
+  // Deployment process:
+  // 1. Make changes
+  // 2. Run:npm run build
+  // 3. run: npx wrangler pages deploy out --project-name ask-gabi

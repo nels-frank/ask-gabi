@@ -186,7 +186,7 @@ export default function WhyAskGabi() {
         {/* CTA */}
         <div className="mt-4">
           <Link
-            href="/why-ask-gabi"
+            href="/about"
             className="group inline-flex items-center gap-3 rounded-xl bg-emerald-900 px-7 py-4 text-sm font-bold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-800 hover:shadow-lg"
           >
             Learn More About ASK GABI

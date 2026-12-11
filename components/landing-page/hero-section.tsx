@@ -171,12 +171,10 @@ export default function HeroSection() {
             {/* WhatsApp CTA */}
             <div className="pl-12 sm:pl-30">
             <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact"
               className="group relative mt-4 inline-flex min-h-[48px] items-center justify-center gap-3 rounded-full bg-gradient-to-b from-emerald-300 to-emerald-500 px-14 sm:px-28 text-[14px] font-bold uppercase tracking-[-0.01em] text-black shadow-[0_0_20px_rgba(52,211,153,0.45)] transition-all duration-200 hover:from-emerald-200 hover:to-emerald-400 hover:shadow-[0_0_30px_rgba(52,211,153,0.6)] sm:min-h-[46px] sm:text-[14px]"
             >
-              Ask Gabi Now
+              Contact Gabi Now
               <ArrowRight
                 size={22}
                 strokeWidth={3}

@@ -47,7 +47,7 @@ export default function FinalAskGabiCTA() {
                 href="/contact"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-lime-400 px-7 py-3 text-sm font-bold text-emerald-950 transition hover:bg-lime-300"
               >
-                Ask Gabi
+                Contact Gabi
                 <ArrowRight className="h-4 w-4" />
               </Link>
 
@@ -55,7 +55,7 @@ export default function FinalAskGabiCTA() {
                 href="/about"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-emerald-700 px-7 py-3 text-sm font-semibold text-white transition hover:border-lime-400 hover:bg-emerald-900"
               >
-                Discover Our Story
+                Discover My Story
               </Link>
             </div>
           </div>
